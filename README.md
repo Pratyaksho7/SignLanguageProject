@@ -1,10 +1,10 @@
-# 🤟 Sign Language Gesture Recognition
+#  Sign Language Gesture Recognition
 
 A real-time sign language gesture recognition system using computer vision and deep learning. The system detects hand gestures via webcam and speaks the recognized word aloud using text-to-speech.
 
 ---
 
-## 📽️ Demo
+##  Demo
 
 > Point your hand at the camera → gesture is detected → word is spoken aloud in real time.
 
@@ -12,11 +12,11 @@ A real-time sign language gesture recognition system using computer vision and d
 
 | Label | Gesture |
 |-------|---------|
-| ✋ STOP | Stop / Halt |
-| 💧 WATER | Water |
-| ✅ YES | Yes |
-| ❌ NO | No |
-| 🙏 THANKYOU | Thank You |
+|  STOP | Stop / Halt |
+|  WATER | Water |
+|  YES | Yes |
+|  NO | No |
+|  THANKYOU | Thank You |
 
 ---
 
@@ -45,7 +45,7 @@ SignLanguageProject/
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 ```
 Webcam Feed
@@ -76,7 +76,7 @@ Text-to-Speech Output (pyttsx3)
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone the repository
 
@@ -125,7 +125,7 @@ python inference.py
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 ```
 Input: (3, 64, 64)  — RGB image
@@ -148,7 +148,7 @@ Output: 5-class logits
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 | Package | Purpose |
 |---------|---------|
@@ -160,7 +160,7 @@ Output: 5-class logits
 
 ---
 
-## ⚠️ Known Issues & Tips
+##  Known Issues & Tips
 
 - **Poor lighting** degrades skin detection significantly — use a well-lit environment
 - **Dark skin tones** may need HSV range tuning in `collect.py` and `inference.py`
@@ -169,7 +169,7 @@ Output: 5-class logits
 
 ---
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 **Model only predicts 2 out of 5 classes:**
 - Make sure `model.py` uses `Conv2d(3, ...)` (RGB), not `Conv2d(1, ...)` (grayscale)
@@ -186,11 +186,7 @@ sudo apt-get install espeak
 
 ---
 
-## 📄 License
 
-MIT License — free to use, modify, and distribute.
-
----
 
 ## 🙌 Acknowledgements
 
